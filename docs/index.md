@@ -14,6 +14,7 @@ Remote worldwide, EU citizen, available for EU hours.
 ## Projects
 
 - [Local SLM Incident Triage](https://wilsonceron.github.io/local-slm-incident-triage/) — cyber incident triage with local small language models on a 6 GB GPU.
+- [LLM Inventory MCP](https://wilsonceron.github.io/llm-inventory-mcp/) ([repository](https://github.com/wilsonceron/llm-inventory-mcp)) — control inventory by talking to a local LLM: typed MCP tools over MySQL, with preview-confirm writes, role checks, idempotency and transactional audit.
 - [XMPP IT Ops Bot](https://wilsonceron.github.io/xmpp-it-ops-bot/) — chat-ops bot that ran internal IT operations in production, every command audited.
 - [Endpoint Antivirus Audit](https://wilsonceron.github.io/endpoint-antivirus-audit/) ([repository](https://github.com/wilsonceron/endpoint-antivirus-audit)) — audit Kaspersky endpoint coverage and trigger on-demand scans via the Kaspersky Security Center API.
 - [Greenbone Vulnerability Automation](https://wilsonceron.github.io/greenbone-vulnerability-automation/) ([repository](https://github.com/wilsonceron/greenbone-vulnerability-automation)) — automate Greenbone/OpenVAS vulnerability assessments via GMP: resource discovery, scan tasks, PDF/JSON reports.
